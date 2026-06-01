@@ -1,0 +1,60 @@
+.customInput {
+  display: flex;
+  flex-direction: column;
+  color: var(--color-text);
+}
+.customInput:has(input[type=checkbox]) {
+  flex-direction: row;
+  align-items: center;
+}
+.customInput__required::after {
+  content: " *";
+  color: red;
+}
+.customInput input[type=text],
+.customInput input[type=number],
+.customInput input[type=email],
+.customInput input[type=password] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(209, 213, 219, 0.5);
+  background: var(--color-input);
+  transition: 0.2s;
+  color: var(--color-text);
+}
+.customInput input[type=text]:focus,
+.customInput input[type=number]:focus,
+.customInput input[type=email]:focus,
+.customInput input[type=password]:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+  outline: none;
+  background-color: var(--color-section-bg);
+}
+.customInput input[type=text]:disabled,
+.customInput input[type=number]:disabled,
+.customInput input[type=email]:disabled,
+.customInput input[type=password]:disabled {
+  background: rgba(255, 255, 255, 0.6);
+}
+.customInput input[type=checkbox] {
+  width: 18px;
+  height: 18px;
+}
+.customInput input[type=checkbox]:checked {
+  accent-color: var(--color-prime);
+}
+
+.labelStart {
+  align-self: start;
+}
+
+.labelCenter {
+  align-self: center;
+}
+
+.labelEnd {
+  align-self: end;
+}
+
+/*# sourceMappingURL=CustomInput.module.css.map */

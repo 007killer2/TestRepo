@@ -1,0 +1,40 @@
+
+.viewUserModal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    border: 1px solid rgba(205, 205, 205, 0.11);
+    padding: 8px;
+    border-radius: 8px;
+    &_info {
+      & > h4 {
+        word-break: break-word;
+      }
+    }
+
+  }
+
+
+
+  &__mods, &__links {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 8px;
+    border: 1px solid rgba(205, 205, 205, 0.11);
+    padding: 8px;
+
+    &_list {
+      display: flex;
+      justify-content: space-evenly;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  }
+}

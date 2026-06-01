@@ -1,0 +1,19 @@
+.root {
+  /* Dim-переменные локально — не засоряем global.css */
+  --c-success-dim: rgba(52, 211, 153, 0.12);
+  --c-warning-dim: rgba(251, 191, 36,  0.12);
+  --c-error-dim:   rgba(248, 113, 113, 0.12);
+}
+
+.success {
+  color: var(--color-success);
+  background: var(--c-success-dim);
+}
+.warning {
+  color: var(--color-warning);
+  background: var(--c-warning-dim);
+}
+.error {
+  color: var(--color-error);
+  background: var(--c-error-dim);
+}

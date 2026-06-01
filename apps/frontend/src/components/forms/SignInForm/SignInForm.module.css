@@ -1,0 +1,55 @@
+.signInFormContainer {
+  padding: 24px 40px;
+  width: 100%;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.signInForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.signInForm input {
+  padding: 11px 8px;
+  border: 1px solid var(--color-border);
+  width: 100%;
+  min-width: 258px;
+  color: var(--secondary-text-color);
+  margin-bottom: 6px;
+}
+.signInForm input:focus {
+  outline: none;
+  border: 1px solid #00376B;
+}
+
+.signInButton {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+.signInFormForgotPassword {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+}
+.signInFormForgotPassword a {
+  color: #00376B;
+  text-decoration: none;
+}
+.signInFormForgotPassword a:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 425px) {
+  .signInFormContainer {
+    padding: 16px;
+  }
+}
+
+/*# sourceMappingURL=SignInForm.module.css.map */

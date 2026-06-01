@@ -1,0 +1,19 @@
+.dashboardStatsSection {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 16px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-section-bg);
+  border-radius: 16px;
+  //padding-left: 1rem;
+  //padding-bottom: 1rem;
+  padding: 1rem;
+
+  .dashboardStatsContainer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

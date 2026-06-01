@@ -1,0 +1,43 @@
+.slimModCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-bg);
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+.slimModCard__desc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+.slimModCard__desc > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 4px;
+}
+.slimModCard__desc > div > p {
+  font-size: var(--font-size-h5);
+}
+
+@media screen and (max-width: 425px) {
+  .slimModCard {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .slimModCard__desc {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .slimModCard__desc > div {
+    align-items: center;
+  }
+}
+
+/*# sourceMappingURL=SlimModCard.module.css.map */

@@ -1,0 +1,39 @@
+.fullContentCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 1rem;
+  width: 250px;
+  min-height: 420px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease;
+}
+.fullContentCard .contentCardTitle {
+  font-size: var(--font-size-h5);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fullContentCard .contentCardModParent {
+  font-size: var(--font-size-h6);
+  font-weight: 500;
+}
+.fullContentCard:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.contentCardControl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.contentCardControl > button {
+  flex: 1;
+}
+
+/*# sourceMappingURL=FullContentCard.module.css.map */

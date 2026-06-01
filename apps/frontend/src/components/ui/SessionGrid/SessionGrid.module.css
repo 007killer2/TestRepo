@@ -1,0 +1,33 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background-color: var(--color-section-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.card.current {
+  border-color: #4caf50;
+}
+.card.revoked {
+  border-color: var(--color-secondary-hover);
+}
+.card .info {
+  margin-bottom: 8px;
+}
+.card .info p {
+  margin: 3px 0;
+  font-size: 0.88rem;
+}
+
+/*# sourceMappingURL=SessionGrid.module.css.map */

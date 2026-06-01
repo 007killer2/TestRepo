@@ -1,0 +1,13 @@
+.listComponent {
+  counter-reset: item;
+  list-style: none;
+}
+.listComponent > li {
+  display: block;
+  counter-increment: item;
+}
+.listComponent li::before {
+  content: counters(item, ".") ". ";
+}
+
+/*# sourceMappingURL=ListComponent.module.css.map */

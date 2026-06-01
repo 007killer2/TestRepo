@@ -1,0 +1,52 @@
+.sectionWrapper {
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.sectionWrapper .legendLevel {
+  font-weight: 600;
+  padding: 0 0.5rem;
+  margin-left: 0.5rem;
+  color: var(--color-text);
+  white-space: normal;
+  min-width: 100px;
+}
+.sectionWrapper .legendLevel__1 {
+  font-size: var(--font-size-h1);
+}
+.sectionWrapper .legendLevel__2 {
+  font-size: var(--font-size-h2);
+}
+.sectionWrapper .legendLevel__3 {
+  font-size: var(--font-size-h3);
+}
+.sectionWrapper .legendLevel__4 {
+  font-size: var(--font-size-h4);
+}
+.sectionWrapper .legendLevel__5 {
+  font-size: var(--font-size-h5);
+}
+.sectionWrapper .legendLevel__6 {
+  font-size: var(--font-size-h6);
+}
+
+legend {
+  display: table;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/*# sourceMappingURL=SectionWrapper.module.css.map */

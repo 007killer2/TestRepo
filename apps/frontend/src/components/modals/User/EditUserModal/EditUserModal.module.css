@@ -1,0 +1,84 @@
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 420px;
+}
+.modalForm___footer {
+  position: sticky;
+  bottom: 5px;
+  left: 0;
+}
+
+.editModalUserDetails {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.editModalUserLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.modalForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modalForm input,
+.modalForm select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(209, 213, 219, 0.5);
+  background: rgba(255, 255, 255, 0.6);
+  transition: 0.2s;
+}
+
+.modalForm input::placeholder {
+  color: #9ca3af;
+}
+
+.modalForm input:focus,
+.modalForm select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.error {
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.5s, transform 0.5s, box-shadow 0.5s;
+}
+
+.submitButton:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+@media screen and (max-width: 768px) {
+  .modalForm {
+    width: 80vw;
+    min-width: initial;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
+
+/*# sourceMappingURL=EditUserModal.module.css.map */

@@ -1,0 +1,1 @@
+export {ModsTableBlock} from "./ModsTableBlock";

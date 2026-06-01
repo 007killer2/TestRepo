@@ -1,0 +1,99 @@
+.modCardContentsList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-width: 500px;
+  max-height: 450px;
+  overflow: scroll;
+}
+
+.modCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 1rem;
+  width: 250px;
+  min-height: 420px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease;
+}
+.modCard:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.modCardLogo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background-color: var(--color-card-bg);
+  padding: 8px;
+}
+
+.modCardInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.modCardPrice {
+  margin-top: 8px;
+}
+
+.modCardHorizontal {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-card-bg);
+  border-radius: 14px;
+  padding: 16px;
+  width: 400px;
+  gap: 16px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.modCardHorizontal:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.modCardHorizontalExt {
+  width: 500px;
+  height: 400px;
+}
+
+.modCardLogo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  border-radius: 8px;
+  padding: 8px;
+  flex-shrink: 0;
+}
+
+.modCardInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.modCardPrice {
+  margin-top: 4px;
+}
+
+.modCardControl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.modCardControl > button {
+  flex: 1;
+}
+
+/*# sourceMappingURL=FullModCard.module.css.map */

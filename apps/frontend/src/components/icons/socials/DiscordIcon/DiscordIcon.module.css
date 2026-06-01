@@ -1,0 +1,9 @@
+.discordIcon {
+  color: #5865F2;
+  transition: color 0.5s ease;
+}
+.discordIcon:hover {
+  color: #4752C4;
+}
+
+/*# sourceMappingURL=DiscordIcon.module.css.map */

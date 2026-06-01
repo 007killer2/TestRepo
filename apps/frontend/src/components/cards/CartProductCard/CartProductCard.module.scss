@@ -1,0 +1,130 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.CartProductCard {
+  @include mixins.flex(row, start, initial);
+  max-width: 780px;
+  width: 100%;
+  height: 180px;
+  gap: 32px;
+  border: 1px solid variables.$lightGrayB;
+  border-radius: 12px;
+}
+
+.CartProductImg {
+  max-height: 180px;
+    max-width: 180px;
+}
+
+.CartProductCardInfoContainer {
+  padding: 32px 32px 32px 0;
+  @include mixins.flex(column, space-between, start);
+
+}
+
+.CartProductTitleAndBtn {
+    @include mixins.flex(row, space-between, start);
+    gap: 16px;
+
+
+  .CartProductTitle {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+    color: variables.$darkGrayF;
+    max-width: 400px;
+    text-align: start;
+  }
+
+  .CartProductRemoveBtn {
+    width: 14px;
+    height: 14px;
+    border: none;
+    background-color: transparent;
+    color: variables.$darkGrayF;
+    outline: none;
+  }
+}
+
+.removeBtnIcon {
+  color: variables.$darkGrayF;
+  transition: color 0.5s, transform 0.5s;
+
+  &:hover {
+    color: variables.$redF;
+    transform: scale(1.35);
+  }
+
+  &:active {
+    color: #b02626;
+    transform: scale(0.9);
+  }
+
+}
+
+.QuantityAndPrice {
+  @include mixins.flex(row, space-between, center);
+  gap: 32px;
+  .CartProductPriceContainer {
+    @include mixins.flex(row, center, center);
+    gap: 16px;
+
+    .CartProductDiscountPrice {
+        //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+        color: variables.$darkGrayF;
+    }
+
+    .CartProductPrice {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+      color: variables.$grayF;
+      text-decoration: line-through;
+      align-self: end;
+    }
+  }
+}
+
+
+@media screen and (max-width: 1024px) {
+  .CartProductCard {
+    width: 100%;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+  .CartProductCard {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 320px;
+    height: max-content;
+    padding: 0 16px 16px 16px;
+  }
+
+  .CartProductImg {
+    width: 100%;
+    max-height: 200px;
+  }
+
+  .CartProductCardInfoContainer {
+    padding: 16px 0 0 0;
+    width: 100%;
+  }
+
+  .CartProductTitleAndBtn {
+
+    align-items: start;
+
+  }
+  .QuantityAndPrice {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .CartProductCard {
+    width: 100%;
+
+  }
+}

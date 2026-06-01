@@ -1,0 +1,9 @@
+.yuoutubeIcon {
+  color: #FF0000;
+  transition: color 0.5s ease;
+}
+.yuoutubeIcon:hover {
+  color: #CC0000;
+}
+
+/*# sourceMappingURL=YoutubeIcon.module.css.map */

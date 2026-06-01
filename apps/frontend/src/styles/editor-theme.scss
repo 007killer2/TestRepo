@@ -1,0 +1,156 @@
+/* editor-theme.css */
+.codex-editor {
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+  /* Общий фон и текст */
+.ce-popover__container,
+.ce-block__content,
+.ce-toolbar,
+.ce-inline-toolbar,
+.ce-settings,
+.ce-popover {
+  background-color: var(--color-section-bg) !important;
+  color: var(--color-text) !important;
+}
+
+.ce-inline-tool-input {
+  color: var(--color-text) !important;
+  background: var(--color-card-bg) !important;
+}
+
+.cdx-button {
+  background: var(--color-card-bg) !important;
+}
+
+.cdx-search-field {
+  background: var(--color-card-bg) !important;
+}
+
+/* Текст в редакторе */
+.ce-block__content {
+  color: var(--color-text) !important;
+}
+
+/* Toolbar кнопки */
+.ce-toolbar__plus,
+.ce-toolbar__settings-btn,
+.ce-inline-tool,
+.ce-conversion-tool,
+.ce-popover-item {
+  color: var(--color-text) !important;
+  fill: var(--color-text) !important;
+  background-color: var(--color-section-bg) !important;
+}
+
+.ce-toolbar__plus:hover,
+.ce-toolbar__settings-btn:hover,
+.ce-inline-tool:hover,
+.ce-popover-item:hover {
+  background: var(--color-card-bg) !important;
+  color: var(--color-primary) !important;
+}
+
+/* Active / selected states */
+.ce-inline-tool--active,
+.ce-popover-item--active {
+  background: var(--color-primary) !important;
+  color: var(--color-text-inverse) !important;
+}
+
+/* Заголовки и параграфы */
+.ce-header,
+.ce-paragraph {
+  color: var(--color-text) !important;
+}
+
+/* Placeholder */
+.ce-paragraph[data-placeholder]:empty::before {
+  color: var(--color-text-light) !important;
+}
+
+/* Бордеры */
+.ce-block--selected .ce-block__content {
+  border-color: var(--color-primary) !important;
+}
+
+/* Input fields (например, в LinkTool) */
+input.ce-popover__search {
+  background: var(--color-card-bg) !important;
+  color: var(--color-text) !important;
+  border: 1px solid var(--color-text-light) !important;
+}
+
+input.ce-popover__search::placeholder {
+  color: var(--color-text-light) !important;
+}
+
+
+.tc-popover {
+  background: var(--color-section-bg) !important;
+}
+
+.ce-code__textarea {
+  color: var(--color-text) !important;
+  background: var(--color-section-bg) !important;
+
+  &:focus {
+    border-color: #4f46e5 !important;
+  }
+}
+
+
+
+//.tc-popover__item-icon {
+//  background: #9c60e7 !important;
+//}
+
+//.tc-toolbox .tc-popover {
+//  top: 25px !important;
+//}
+.tc-popover__item-icon {
+  background: var(--tc-bg-popover-icon) !important;
+}
+
+.tc-toolbox .tc-popover {
+  //top: 25px !important;
+  background: var(--tc-bg-popover) !important;
+  border: 1px solid var(--tc-border-color) !important;
+}
+
+.tc-add-column svg,
+.tc-add-row svg {
+  background-color: var(--tc-bg-add) !important;
+  //border-radius: 4px;
+  transition: background 0.2s ease-in-out;
+}
+
+.tc-add-column:hover,
+.tc-add-row:hover {
+  background: var(--tc-bg-add-hover) !important;
+}
+
+.tc-add-row:hover:before {
+  background-color: var(--tc-bg-selected) !important;
+}
+
+.tc-cell--selected,
+.tc-row--selected {
+  background: var(--tc-bg-selected) !important;
+}
+
+.tc-table--heading .tc-row:first-child {
+  background: var(--tc-bg-heading) !important;
+}
+
+.ce-block--selected .ce-block__content {
+  background: var(--color-select) !important;
+}
+
+@media screen and (max-width: 650px) {
+  .ce-popover .ce-popover__container {
+    bottom: 85px;
+  }
+
+}

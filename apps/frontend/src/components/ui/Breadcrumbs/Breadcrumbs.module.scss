@@ -1,0 +1,47 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.breadcrumb {
+  @include mixins.flex(row, start, center);
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 40px;
+  gap: 32px;
+
+  .crumbLink {
+    @include mixins.flex(row, center, center);
+    border: 1px solid variables.$lightGrayB;
+    border-radius: 6px;
+    height: 100%;
+
+    //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+    color: variables.$grayF;
+    padding: 8px 16px;
+
+    //&:after {
+    //  content: "";
+    //  width: 100%;
+    //  height: 2px;
+    //  background-color: red;
+    //}
+  }
+
+  div {
+    @extend .crumbLink;
+    color: variables.$darkGrayF;
+  }
+
+  //hr {
+  //  border: 1px solid $lightGrayB;
+  //  transform: rotate(180deg);
+  //  width: 16px;
+  //}
+
+}
+
+
+@media screen and (max-width: 1024px) {
+    .breadcrumb {
+        padding: 16px;
+    }
+}

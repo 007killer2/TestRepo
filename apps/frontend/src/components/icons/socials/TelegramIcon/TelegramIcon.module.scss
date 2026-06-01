@@ -1,0 +1,10 @@
+
+.telegramIcon {
+  color: #26A5E4;
+
+  transition: color 0.5s ease;
+
+  &:hover {
+    color: #1E8FCC;
+  }
+}

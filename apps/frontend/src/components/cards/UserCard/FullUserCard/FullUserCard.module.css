@@ -1,0 +1,90 @@
+.viewUserModal {
+  display: flex;
+  flex-direction: column;
+}
+
+.userCardHeader {
+  display: flex;
+}
+.userCardHeader .userCardInfo {
+  border: 1px solid rgba(205, 205, 205, 0.11);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.userCardModsList {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.userCardModsList > div {
+  margin-top: 14px;
+  margin-left: 16px;
+  width: 100%;
+}
+
+.userCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+  padding: 1rem;
+  width: 250px;
+  min-height: 420px;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 0.2s ease;
+}
+.userCard .userCardUsername {
+  font-size: var(--font-size-h5);
+  font-weight: 600;
+}
+.userCard:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.userCard h4 {
+  margin: 4px 0;
+  text-align: center;
+}
+
+.userCard h5 {
+  margin: 2px 0 8px 0;
+  text-align: center;
+}
+
+.userCard p {
+  text-align: center;
+}
+
+.userCardControl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.userCardControl > button {
+  flex: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .viewUserModal {
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+  }
+  .userCardHeader {
+    flex-direction: column;
+    overflow: auto;
+  }
+  .userCardInfo {
+    order: 2;
+  }
+}
+
+/*# sourceMappingURL=FullUserCard.module.css.map */

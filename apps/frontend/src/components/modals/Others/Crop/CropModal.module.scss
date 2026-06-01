@@ -1,0 +1,37 @@
+
+.cropModal {
+  position: relative;
+ width: 100%;
+}
+
+.cropContainer {
+  width: 100%;
+  height: 60vh;
+  min-height: 300px; // ✅ добавь обязательно
+  max-height: 450px;
+  position: relative;
+  overflow: hidden; // безопасно
+}
+
+.cropControls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+
+  .controls {
+    display: flex;
+    gap: 10px;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 4px;
+  }
+
+  select, button {
+    padding: 5px 10px;
+  }
+
+}

@@ -1,0 +1,20 @@
+.editorContainer {
+  background-color: var(--color-section-bg);
+}
+
+/* Editor.module.css */
+:global(.ce-toolbar__content) {
+  background: var(--color-card-bg);
+  color: green;
+}
+
+:global(.ce-inline-toolbar) {
+  background: var(--color-card-bg);
+  color: red;
+}
+
+:global(.ce-block__content) {
+  color: var(--color-text);
+}
+
+/*# sourceMappingURL=Editor.module.css.map */

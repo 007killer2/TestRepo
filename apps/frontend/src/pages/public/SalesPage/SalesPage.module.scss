@@ -1,0 +1,42 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.Sales {
+  padding: 0 40px;
+}
+
+.SalesHeader {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+}
+
+
+.SalesProductsContainer {
+  @include mixins.flex(row, center, start);
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 40px;
+
+  .NoProducts {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .Sales {
+    padding: 0 16px;
+  }
+
+  .SalesProductsContainer{
+    gap: 12px;
+  }
+
+
+}
+
+@media screen and (max-width: 425px){
+  .SalesHeader {
+    //@include mixins.fontSizeAndWeight(4.8rem, 700);
+  }
+
+}

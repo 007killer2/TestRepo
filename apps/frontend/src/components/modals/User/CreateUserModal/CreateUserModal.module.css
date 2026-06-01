@@ -1,0 +1,64 @@
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.modalForm__Inputs {
+  overflow-y: scroll;
+  max-height: 50vh;
+}
+
+.createModalUserDetails {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.createModalUserDetailsRole {
+  display: flex;
+  flex-direction: column;
+}
+
+.createModalUserLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.modalForm select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(209, 213, 219, 0.5);
+  background: rgba(255, 255, 255, 0.6);
+  transition: 0.2s;
+}
+
+.modalForm select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.error {
+  color: #ef4444;
+  margin-top: 4px;
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background- 0.5s;
+}
+
+.submitButton:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+}
+
+/*# sourceMappingURL=CreateUserModal.module.css.map */

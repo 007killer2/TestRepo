@@ -1,0 +1,63 @@
+.badge {
+  display:       inline-flex;
+  align-items:   center;
+  padding:       2px 8px;
+  border-radius: var(--radius-sm);
+  font-size:     11px;
+  font-weight:   500;
+  white-space:   nowrap;
+  line-height:   1.6;
+}
+
+/*
+  Dim-переменные определены здесь локально.
+  Значения rgba — от ярких примитивов, работают в обоих режимах.
+  Текст (--color-*) берётся из global.css и автоматически
+  меняется между тёмным и светлым оттенком нужного цвета.
+*/
+.badge {
+  --c-success-dim: rgba(52,  211, 153, 0.12);
+  --c-warning-dim: rgba(251, 191, 36,  0.12);
+  --c-error-dim:   rgba(248, 113, 113, 0.12);
+  --c-prime-dim:   rgba(167, 139, 250, 0.12);
+  --c-sky-dim:     rgba(56,  189, 248, 0.12);
+  --c-primary-dim: rgba(91,  124, 253, 0.12);
+}
+
+/* ── Цветовые группы ─────────────────────────────────────────────────── */
+
+.success {
+  background: var(--c-success-dim);
+  color:      var(--color-success);
+}
+
+.warning {
+  background: var(--c-warning-dim);
+  color:      var(--color-warning);
+}
+
+.error {
+  background: var(--c-error-dim);
+  color:      var(--color-error);
+}
+
+.sky {
+  background: var(--c-sky-dim);
+  color:      var(--color-sky);
+}
+
+.prime {
+  background: var(--c-prime-dim);
+  color:      var(--color-prime);
+}
+
+.primary {
+  background: var(--c-primary-dim);
+  color:      var(--color-primary);
+}
+
+/* Нейтральный — для draft, obsolete, neutral-статусов */
+.neutral {
+  background: var(--color-card-bg-sub);
+  color:      var(--color-text-light);
+}

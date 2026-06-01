@@ -1,0 +1,13 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.Category {
+  padding: 0 40px;
+}
+
+@media screen and (max-width: 1024px) {
+  .Category {
+    padding: 0 16px;
+  }
+
+}

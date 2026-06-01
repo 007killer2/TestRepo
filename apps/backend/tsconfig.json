@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@backend/*": ["./src/*"]
+    },
+    "allowSyntheticDefaultImports": true
+  },
+//  "references": [
+//    { "path": "../../packages/shared" }
+//  ],
+  "include": ["src"]
+}

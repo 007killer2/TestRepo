@@ -1,0 +1,247 @@
+//.header {
+//  display: flex;
+//  justify-content: space-between;
+//  align-items: center;
+//
+//  & > div {
+//    display: flex;
+//    align-items: center;
+//    gap: 1rem;
+//  }
+//}
+//
+//.headerTitle {
+//  font-size: var(--font-size-h6);
+//}
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: center;
+  animation: up .4s ease both;
+  margin-bottom: 1rem;
+
+  &Title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+
+    h1 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--color-surface, #9aa0b4);//--muted
+    }
+
+  }
+
+  &Actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-mid);
+  //background-color: var(--color-section-bg);
+  //color: var(--color-text-light);
+  transition: var(--transition-fast);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dangerBtn {
+  color: var(--color-error);
+  border: 1px solid var(--color-error);
+  background-color: var(--color-section-bg);
+}
+
+.editGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+}
+
+.leftCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: sticky;
+  top: 0.5rem;
+  min-width: 320px;
+  align-self: start;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  &__label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+
+  &__input {
+    width: 100%;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border-mid);
+    background: var(--color-card-bg-sub);
+    color: var(--color-text);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    transition: var(--transition-fast);
+    outline: none;
+  }
+}
+
+.metaList {
+  list-style: none;
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 13px;
+  }
+
+  &__label {
+    color: var(--color-text-muted);
+    font-size: 12px;
+  }
+
+  &__value {
+    color: var(--color-text);
+    font-size: 12px;
+  }
+}
+
+.row_2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.sectionCard {
+  background-color: var(--color-section-bg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--box-shadow);
+  border-radius: 12px;
+}
+
+.sectionHead {
+  border-bottom: 1px solid var(--color-border-mid);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  .sectionTitle {
+    font-size: var(--font-size-xs);
+
+    &__danger {
+      color: var(--color-error);
+      font-size: var(--font-size-xs);
+    }
+  }
+}
+
+.dangerZone {
+  border: 1px solid var(--color-error);
+}
+
+.sectionBody {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+
+/* ── Результаты поиска ──────────────────────────────────────────────────── */
+.results {
+  max-height:  240px;
+  overflow-y:  auto;
+}
+
+.resultList {
+  list-style: none;
+  display:    flex;
+  flex-direction: column;
+}
+
+.resultItem {
+  display:       flex;
+  align-items:   center;
+  gap:           12px;
+  padding:       9px 16px;
+  border-bottom: 1px solid var(--color-border);
+  transition:    background var(--transition-fast);
+
+  &:last-child { border-bottom: none; }
+  &:hover      { background: var(--color-section-bg); }
+}
+
+/* ── Список привязанных ─────────────────────────────────────────────────── */
+.attachedList {
+  list-style: none;
+  display:    flex;
+  flex-direction: column;
+}
+
+.attachedItem {
+  display:       flex;
+  align-items:   center;
+  gap:           12px;
+  padding:       10px 16px;
+  border-bottom: 1px solid var(--color-border);
+  transition:    background var(--transition-fast);
+
+  &:last-child { border-bottom: none; }
+  &:hover      { background: var(--color-section-bg); }
+}
+
+/* ── Общее для строк ────────────────────────────────────────────────────── */
+.info {
+  flex:      1;
+  min-width: 0;
+}
+
+.itemName {
+  font-size:   13px;
+  font-weight: 500;
+  color:       var(--color-text);
+}
+
+.itemMeta {
+  display:     flex;
+  align-items: center;
+  gap:         8px;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 768px){
+  .editGrid {
+    grid-template-columns: 1fr;
+  }
+}

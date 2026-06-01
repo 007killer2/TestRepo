@@ -1,0 +1,61 @@
+.card {
+  background:    var(--color-section-bg);
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow:      hidden;
+}
+
+.head {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  padding:         12px 16px;
+  border-bottom:   1px solid var(--color-border);
+}
+
+.title { font-size: 13px; font-weight: 600; color: var(--color-text); }
+.meta  { font-size: 12px; color: var(--color-text-muted); }
+
+.body { padding: 14px 16px; }
+
+.svg {
+  width:   100%;
+  height:  auto;
+  display: block;
+}
+
+.xAxis {
+  display:         flex;
+  justify-content: space-between;
+  margin-top:      6px;
+}
+
+.xLabel {
+  font-size: 11px;
+  color:     var(--color-text-muted);
+}
+
+.legend {
+  display:    flex;
+  gap:        16px;
+  margin-top: 12px;
+  flex-wrap:  wrap;
+}
+
+.legendItem {
+  display:     flex;
+  align-items: center;
+  gap:         6px;
+}
+
+.legendDot {
+  width:         8px;
+  height:        8px;
+  border-radius: 2px;
+  flex-shrink:   0;
+}
+
+.legendLabel {
+  font-size: 12px;
+  color:     var(--color-text-light);
+}

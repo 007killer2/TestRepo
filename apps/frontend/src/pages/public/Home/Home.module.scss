@@ -1,0 +1,6 @@
+@use "@frontend/styles/mixins";
+
+.Home {
+  @include mixins.flex(column, center, normal);
+  gap: 80px;
+}

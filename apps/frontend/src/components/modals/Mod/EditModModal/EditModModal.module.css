@@ -1,0 +1,12 @@
+.editModalUserDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.editModalUserDetailsGeneral {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+/*# sourceMappingURL=EditModModal.module.css.map */

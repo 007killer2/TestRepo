@@ -1,0 +1,38 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.AddToCartBtn {
+  background-color: variables.$lightBlueO;
+  color: variables.$whiteF;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  width: 284px;
+
+  padding: 16px 32px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+
+  transition: background-color 0.5s, color 0.5s;
+
+  &:hover {
+    background-color: variables.$darkGrayBG;
+  }
+
+  &:active {
+    background-color: variables.$whiteBG;
+    color: variables.$darkGrayF;
+  }
+
+  &:disabled {
+    background-color: variables.$whiteBG;
+    color: variables.$darkGrayF;
+    cursor: initial;
+  }
+
+}
+
+@media screen and (max-width: 425px) {
+  .AddToCartBtn {
+    width: 100%;
+  }
+}

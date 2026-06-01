@@ -1,0 +1,9 @@
+.xIcon {
+  color: var(--color-text);
+
+  transition: color 0.5s ease;
+
+  &:hover {
+    color: #333333;
+  }
+}

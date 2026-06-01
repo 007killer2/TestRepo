@@ -1,0 +1,16 @@
+.generalInfoSection {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.baseInputsContainer {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/*# sourceMappingURL=GeneralInfoSection.module.css.map */

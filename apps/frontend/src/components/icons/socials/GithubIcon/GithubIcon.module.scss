@@ -1,0 +1,10 @@
+
+.githubIcon {
+  color: var(--color-text);
+
+  transition: color 0.5s ease;
+
+  &:hover {
+    color: #24292f;
+  }
+}

@@ -1,0 +1,38 @@
+.signupPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 50px;
+}
+
+.have_account_container {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  margin-top: 10px;
+}
+
+.have_account {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  margin: 20px;
+}
+.have_account a {
+  color: #0095F6;
+  text-decoration: none;
+}
+.have_account a:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=SignUp.module.css.map */

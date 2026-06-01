@@ -1,0 +1,47 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+.iconWrapper {
+  position: relative;
+
+}
+
+
+
+.CartIcon {
+  //color: variables.$darkGrayF;
+  color: var(--color-text);
+  transition: color 0.5s;
+  //width: 24px;
+  //height: 24px;
+  &:hover {
+    color: variables.$brightBlueF;
+  }
+}
+
+.iconWrapperHovered {
+  color: variables.$brightBlueF;
+}
+
+.badge {
+  position: absolute;
+  top: 7px;
+  right: 0;
+  background-color: variables.$brightBlueBG;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.badge:hover {
+  color: red;
+}
+
+.badgeText {
+  color: variables.$whiteF;
+  font-size: 0.5rem;
+  //@include mixins.fontSizeAndWeight(1.2rem, 600);
+}

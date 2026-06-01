@@ -1,0 +1,9 @@
+.githubIcon {
+  color: var(--color-text);
+  transition: color 0.5s ease;
+}
+.githubIcon:hover {
+  color: #24292f;
+}
+
+/*# sourceMappingURL=GithubIcon.module.css.map */

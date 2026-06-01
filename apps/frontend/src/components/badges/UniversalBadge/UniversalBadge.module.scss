@@ -1,0 +1,13 @@
+.universalBadge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-family: monospace; /* моноширинный шрифт для версий */
+  color: #111827; /* тёмный цвет текста */
+  background-color: #e5e7eb; /* светлый серый фон */
+  border: 1px solid #d1d5db; /* лёгкая граница */
+  text-align: center;
+  white-space: nowrap; /* предотвращаем перенос версий */
+}

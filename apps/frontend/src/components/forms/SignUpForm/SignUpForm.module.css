@@ -1,0 +1,63 @@
+.signUpFormContainer {
+  padding: 24px 40px;
+  width: 100%;
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.signUpFormContainer h2 {
+  color: var(--secondary-text-color);
+  margin-bottom: 38px;
+  max-width: 288px;
+  padding: 10px;
+}
+
+.signUpForm {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.signUpForm input {
+  padding: 11px 8px;
+  border: 1px solid #DBDBDB;
+  width: 100%;
+  min-width: 258px;
+  color: var(--secondary-text-color);
+  margin-bottom: 6px;
+}
+.signUpForm input:focus {
+  outline: none;
+  border: 1px solid #00376B;
+}
+
+.signUpTextBlock {
+  max-width: 288px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+  margin: 26px 0;
+}
+.signUpTextBlock p, .signUpTextBlock span {
+  color: var(--secondary-text-color);
+}
+.signUpTextBlock a {
+  color: #00376B;
+  text-decoration: none;
+}
+.signUpTextBlock a:hover {
+  text-decoration: underline;
+}
+
+.signUpBtn {
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 425px) {
+  .signUpFormContainer {
+    padding: 16px;
+  }
+}
+
+/*# sourceMappingURL=SignUpForm.module.css.map */

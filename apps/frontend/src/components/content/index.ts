@@ -1,0 +1,1 @@
+export {ContentsTable} from "./ContentsTable/ContentsTable";

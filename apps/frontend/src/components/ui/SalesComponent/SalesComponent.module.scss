@@ -1,0 +1,110 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.SalesComponent {
+  padding: 0 40px;
+}
+
+.SaleProductsContainer {
+  @include mixins.flex(row, center, center);
+  flex-wrap: wrap;
+  gap: 32px;
+
+  .SaleProduct {
+    width: 316px;
+    min-height: 422px;
+    position: relative;
+    border-radius: 12px;
+    border: 1px solid variables.$lightGrayB;
+
+    img {
+      width: calc(100% - 8px);
+      max-height: 284px;
+      margin: 4px;
+    }
+
+  }
+}
+
+.NoProducts {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+  text-align: center;
+}
+
+
+.ProductsInfo {
+  padding: 0 32px;
+
+  .ProductTitleHeader {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+}
+
+.ProductPriceInfo {
+
+  @include mixins.flex(row, start, end);
+  gap: 16px;
+
+  .ProductPrice {
+    color: variables.$darkGrayF;
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+  }
+
+  .ProductDiscountPrice {
+    color: variables.$grayF;
+    text-decoration: line-through;
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+    margin-bottom: 2px;
+
+  }
+
+  .ProductDiscount {
+    background-color: variables.$lightBlueBG;
+    color: variables.$whiteF;
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+    width: max-content;
+    padding: 4px 8px;
+    border-radius: 6px;
+
+    position: absolute;
+    top: 16px;
+    right: 16px;
+  }
+}
+
+
+@media screen and (max-width: 768px){
+
+  .SalesComponent {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .SaleProductsContainer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+
+    .SaleProduct {
+      width: 100%;
+
+      img {
+        max-height: initial;
+      }
+
+    }
+  }
+
+}
+
+@media screen and (max-width: 425px) {
+  .SalesComponent {
+    padding: 0 20px;
+  }
+}

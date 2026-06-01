@@ -1,0 +1,196 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+
+.publicContentCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--color-card-bg);
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
+
+  padding: 20px;
+  width: 250px;
+  height: max-content;
+  max-height: max-content;
+  text-align: center;
+
+  position: relative;
+
+  .contentCardTitle {
+    width: 100%;
+    font-size: var(--font-size-h5);
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+  }
+
+  .contentCardModParent {
+    font-size: var(--font-size-h6);
+    font-weight: 500;
+  }
+
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
+.ProductImage {
+  position: relative;
+  object-fit: contain;
+}
+
+
+
+
+.ProductInfo {
+  padding: 20px 32px 0 32px;
+  gap: 16px;
+
+}
+
+.ProductTitle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  font-size: var(--font-size-h4);
+
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+
+}
+
+
+.ProductPriceInfo {
+  @include mixins.flex(row, start, end);
+  margin-top: 16px;
+  margin-bottom: 32px;
+  gap: 16px;
+}
+
+
+.ProductDPrice {
+
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+}
+
+.ProductPrice {
+
+    text-decoration: line-through;
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+}
+
+
+
+.ProductDiscount {
+  background-color: variables.$lightBlueBG;
+  color: variables.$whiteF;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  width: max-content;
+  padding: 4px 8px;
+  border-radius: 6px;
+
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.free {
+  background-color: variables.$redBG;
+}
+
+
+////////////////////
+
+.HiddenBtn {
+  position: absolute;
+  top: 224px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s, visibility 0.5s;
+
+}
+
+.ProductCard:hover .HiddenBtn {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+
+
+
+.tooltip {
+  border-bottom: 1px dotted #0077AA;
+  cursor: help;
+}
+
+.tooltip::after {
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 8px 8px 8px 0px;
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+  color: #FFF;
+  content: attr(data-tooltip); /* Главная часть кода, определяющая содержимое всплывающей подсказки */
+  margin-top: -24px;
+  opacity: 0; /* Наш элемент прозрачен... */
+  padding: 3px 7px;
+  position: absolute;
+  left: 0;
+  bottom: 40px;
+  visibility: hidden; /* ...и скрыт. */
+
+  transition: all 0.4s ease-in-out; /* Добавить плавности по вкусу */
+}
+
+.tooltip:hover::after {
+  opacity: 1; /* Показываем его */
+  visibility: visible;
+}
+
+
+@media screen and (max-width: 1024px) {
+  .AddToCartBtn {
+    width: 75%;
+    padding: 8px 16px;
+    top: 55%;
+
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .AddToCartBtn, .HiddenBtn {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .ProductCard {
+    width: 100%;
+
+    .ProductInfo {
+      .ProductTitle {
+        //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+      }
+
+      .ProductPriceInfo {
+        .ProductDPrice {
+          //@include mixins.fontSizeAndWeight(variables.$fontSize30, 600);
+        }
+        .ProductPrice {
+          //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+        }
+      }
+    }
+  }
+}

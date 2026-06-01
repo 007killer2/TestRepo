@@ -1,0 +1,43 @@
+.slimContentCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  background-color: var(--color-card-bg);
+}
+.slimContentCard__desc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+.slimContentCard__desc > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 4px;
+}
+.slimContentCard__desc > div > p {
+  font-size: var(--font-size-h5);
+}
+
+@media screen and (max-width: 425px) {
+  .slimContentCard {
+    flex-direction: column;
+    justify-content: center;
+  }
+  .slimContentCard__desc {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .slimContentCard__desc > div {
+    align-items: center;
+  }
+}
+
+/*# sourceMappingURL=SlimContentCard.module.css.map */

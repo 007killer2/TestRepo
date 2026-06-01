@@ -1,0 +1,38 @@
+.appLoading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.app {
+    background-color: var(--color-bg);
+    position: relative;
+}
+
+/*.themeSwitcher {*/
+/*    position: fixed;*/
+/*    bottom: 45px;*/
+/*    right: 15px;*/
+/*    z-index: var(--z-index-toast);*/
+/*}*/
+
+.enableConsoleBtn {
+    position: fixed;
+    bottom: 155px;
+    right: 15px;
+    z-index: var(--z-index-toast);
+}
+
+/* stylelint-disable-next-line selector-pseudo-class-no-unknown */
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+@media screen and (max-width: 768px) {
+    .themeSwitcher {
+        bottom: 86px;
+    }
+}

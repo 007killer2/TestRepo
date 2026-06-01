@@ -1,0 +1,133 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.ContactCardContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 32px;
+  width: 100%;
+}
+
+
+.ContactCard {
+  flex: 0 0 60%;
+  border-radius: 12px;
+  padding: 32px;
+  background-color: var(--color-card-bg);
+
+
+  & > h4 {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+    //color: variables.$grayF;
+  }
+
+  & > p {
+    // mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+    //color: variables.$darkGrayF;
+  }
+}
+
+.contactCardLeft {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--color-card-bg);
+
+  .userCardBaseInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    //max-width: 120px;
+    & > p {
+      font-size: var(--font-size-h3);
+      font-weight: 600;
+    }
+  }
+
+  .userCardAvatar {
+    width: 90px;
+    border-radius: 50%;
+  }
+}
+
+.Socials {
+  flex: 0 0 40%;
+  @include mixins.flex(column, start, start);
+  gap: 16px;
+
+  .SocialsLinks {
+    @include mixins.flex(row, start, center);
+    gap: 16px;
+    flex-wrap: wrap;
+
+    a {
+      //color: variables.$darkGrayF;
+      //font-size: 2.0rem;
+    }
+
+    .GithubIcon {
+      //color: variables.$darkGrayF;
+      transition: color 0.5s;
+      &:hover {
+        //color: #000000;
+      }
+    }
+
+
+    .LinkedinIcon {
+      //color: variables.$darkGrayF;
+      transition: color 0.5s;
+
+      &:hover {
+        //color: variables.$lightBlueF;
+      }
+    }
+
+    .DiscordIcon {
+      //color: variables.$darkGrayF;
+      transition: color 0.5s;
+
+      &:hover {
+        //color: #7289DA;
+      }
+    }
+  }
+}
+
+.socialLinksEmpty {
+  //font-size: var(--font-size-lg);
+}
+
+@media screen and (max-width: 768px) {
+
+  .ContactCardContainer {
+    flex-direction: column;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .ContactCard {
+    margin-top: 8px;
+    padding: 8px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+
+  }
+
+  .Socials {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 8px;
+    .SocialsLinks {
+      justify-content: center;
+    }
+  }
+}
+
+

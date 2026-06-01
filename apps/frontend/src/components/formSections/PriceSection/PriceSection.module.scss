@@ -1,0 +1,13 @@
+.priceSection {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  //flex-wrap: wrap;
+}
+
+.ratesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+}

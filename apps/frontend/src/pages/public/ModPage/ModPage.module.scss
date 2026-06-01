@@ -1,0 +1,88 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.Category {
+  padding: 0 40px;
+}
+
+.ModInfoContainer {
+
+  background-color: var(--color-bg);
+  padding: 12px;
+  border-radius: 16px;
+
+
+  h2 {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+
+  }
+
+  h3 {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize24, 500);
+  }
+
+  p {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+    color: variables.$grayF;
+  }
+
+  a {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize24, 600);
+
+    transition: text-decoration 0.5s, color 0.5s;
+    &:hover {
+      text-decoration: underline;
+      color: variables.$lightBlueF;
+    }
+  }
+
+}
+
+.modInfoDesc {
+  line-height: 26px;
+  overflow: hidden;
+}
+
+.CategoryHeader {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+}
+
+
+.Author {
+  list-style: none;
+  margin-left: 8px;
+}
+
+
+////////////////////////
+
+
+.CategoryProductsContainer {
+  @include mixins.flex(row, center, start);
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 40px;
+
+  .NoProducts {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+    text-align: center;
+  }
+}
+
+
+@media screen and (max-width: 1024px) {
+  .Category {
+    padding: 0 16px;
+  }
+
+  .CategoryProductsContainer{
+    gap: 12px;
+  }
+
+}
+
+@media screen and (max-width: 425px){
+  .CategoryHeader {
+    //@include mixins.fontSizeAndWeight(4.8rem, 700);
+  }
+}

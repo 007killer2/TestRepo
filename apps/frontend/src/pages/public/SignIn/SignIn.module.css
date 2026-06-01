@@ -1,0 +1,36 @@
+.signin {
+  display: flex;
+  flex-direction: row;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-top: 81px;
+}
+
+.signinFormContainer {
+  flex-grow: 1;
+  margin: 2px;
+}
+
+.dontHaveAccountContainer {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  margin-top: 10px;
+}
+
+.dontHaveAccount {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  margin: 20px;
+}
+.dontHaveAccount a {
+  color: #0095F6;
+  text-decoration: none;
+}
+.dontHaveAccount a:hover {
+  text-decoration: underline;
+}
+
+/*# sourceMappingURL=SignIn.module.css.map */

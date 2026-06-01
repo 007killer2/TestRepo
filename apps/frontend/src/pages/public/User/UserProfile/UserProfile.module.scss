@@ -1,0 +1,145 @@
+//.userProfile {
+//
+//}
+
+//.profileSidebar {
+//  background-color: var(--color-bg);
+//  border: none;
+//  top: 140px;
+//}
+
+.activeLink {
+  //color: var(--color-active-link);
+  background: var(--color-card-bg, #1b2030);//--panel-2
+  //color: var(--color-text, #e6e8ee);//--text
+  color: var(--color-primary-hover);
+}
+
+//:root {
+//  --bg: #0f1115;
+//  --panel: #151821;
+//  --panel-2: #1b2030;
+//  --border: #23283a;
+//  --text: #e6e8ee;
+//  --muted: #9aa0b4;
+//  --primary: #6ea8fe;
+//  --success: #4ade80;
+//  --danger: #f87171;
+//  --warning: #fbbf24;
+//  --radius: 12px;
+//  --radius-sm: 8px;
+//  --gap: 16px;
+//}
+
+.profileSidebar {
+  background: var(--color-section-bg, #151821);//--panel
+  border-right: 1px solid var(--border, #23283a);//--border
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  //& span {
+  //  font-size: 0.8rem;
+  //}
+}
+
+.sidebar_profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border, #23283a);//--border
+}
+
+.avatar_lg {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border, #23283a);//--border
+}
+
+.sidebar_profile .meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.role {
+  font-size: 12px;
+  color: var(--muted, #9aa0b4);//--muted
+  text-transform: capitalize;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+//.menu a {
+//  padding: 10px 12px;
+//  border-radius: var(--radius-sm);
+//  font-size: 14px;
+//  color: var(--muted);
+//  display: flex;
+//  align-items: center;
+//  gap: 10px;
+//}
+//
+//.menu a.active,
+//.menu a:hover {
+//  background: var(--panel-2);
+//  color: var(--text);
+//}
+
+
+//@media (max-width: 900px) {
+//
+//  .profileSidebar {
+//    position: fixed;
+//    //top: 0?;
+//
+//    left: 0;
+//    bottom: 0;
+//    width: 100%;
+//    //height: 250px;
+//    //transform: translateX(-100%);
+//    //transition: transform 0.2s ease;
+//
+//
+//    flex-direction: row;
+//
+//  }
+//
+//  .sidebar_profile {
+//    border-bottom: none;
+//    border-right:  1px solid var(--color-border);
+//  }
+//
+//  .menu {
+//    flex-direction: row;
+//  }
+//
+//  .sidebar.open { transform: translateX(0); }
+//
+//  //.burger { display: inline-flex; align-items: center; justify-content: center; }
+//
+//}
+
+.userProfile {
+  display: flex;
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  .profileSidebar {
+    top: initial;
+  }
+}

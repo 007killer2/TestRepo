@@ -1,0 +1,34 @@
+.tooltipWrapper {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  opacity: 0;
+}
+.tooltipWrapper.visible {
+  opacity: 1;
+}
+
+.tooltip {
+  position: relative;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  padding: 8px 12px;
+  font-size: 14px;
+  border-radius: 4px;
+  overflow: visible;
+  pointer-events: auto;
+}
+
+.arrow {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  transform: rotate(45deg);
+  z-index: -1;
+}
+
+/*# sourceMappingURL=TooltipProvider.module.css.map */

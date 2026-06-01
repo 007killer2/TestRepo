@@ -1,0 +1,161 @@
+.root {
+  //max-width: 620px;
+  background: var(--color-section-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  //padding: 16px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 12px;
+}
+
+.header {
+  //display: flex;
+  //align-items: center;
+  //justify-content: space-between;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-radius: var(--radius-lg);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-section-bg);
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 0.5px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+  //background: var(--color-bg);
+}
+
+.row {
+  //background: var(--color-card-bg);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 16px;
+  border-bottom: 0.5px solid var(--color-border);
+  transition: background 0.15s;
+
+  &:last-child { border-bottom: none; }
+  &:hover { background: var(--color-card-bg); }
+}
+
+// ── Иконка провайдера ──────────────────────────────────────────────
+
+.icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  border: 0.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// Цвет фона и иконки для каждого провайдера
+.icon_google   { background: #fef0ec; color: #d85a30; }
+.icon_github   { background: #f1efe8; color: #2c2c2a; }
+.icon_discord  { background: #eeedfe; color: #534ab7; }
+.icon_steam    { background: #e6f1fb; color: #185fa5; }
+.icon_apple    { background: #2c2c2a; color: #f1efe8; }
+.icon_vk       { background: #e6f1fb; color: #0c447c; }
+.icon_telegram { background: #e6f1fb; color: #185fa5; }
+
+// ── Текст ──────────────────────────────────────────────────────────
+
+.info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.sub {
+  font-size: 12px;
+  color: var(--color-text-light);
+}
+
+// ── Бейдж статуса ─────────────────────────────────────────────────
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 20px;
+  flex-shrink: 0;
+}
+
+.badge_on {
+  background: #eaf3de;
+  color: #3b6d11;
+
+  .dot {
+    background: #639922;
+  }
+}
+
+.badge_off {
+  background: var(--color-card-bg);
+  color: var(--color-text);
+  border: 0.5px solid var(--color-border);
+
+  .dot {
+    background: var(--color-text-light);
+    opacity: 0.4;
+  }
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+// ── Кнопки ────────────────────────────────────────────────────────
+
+.btn {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 13px;
+  border-radius: 4px;
+  border: 0.5px solid var(--color-border-mid);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+  flex-shrink: 0;
+
+  &:hover { background: var(--color-section-bg); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+.btn_danger {
+  color: #a32d2d;
+  border-color: rgba(#f09595, 0.4);
+
+  &:hover { background: #fcebeb; }
+}

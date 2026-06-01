@@ -1,0 +1,48 @@
+
+.slimContentCard {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 8px 16px;
+  background-color: var(--color-card-bg);
+  &__desc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 4px;
+    & > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      gap: 4px;
+
+      & > p {
+        font-size: var(--font-size-h5);
+      }
+    }
+
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .slimContentCard {
+    flex-direction: column;
+    justify-content: center;
+
+    &__desc {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      & > div {
+        align-items: center;
+      }
+    }
+  }
+
+}

@@ -1,0 +1,76 @@
+.customInput {
+  display: flex;
+  flex-direction: column;
+  //font-size: 0.9rem;
+  color: var(--color-text);
+  //width: 100%;
+
+  &:has(input[type="checkbox"]) {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  &__required {
+    &::after {
+      content: " *";
+      color: red;
+    }
+  }
+
+
+  input[type="text"],
+  input[type="number"],
+  input[type="email"],
+  input[type="password"] {
+    //margin-bottom: 1rem; TODO: Временно
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(209,213,219,0.5);
+    //font-size: 0.9rem;
+    background: var(--color-input);
+    transition: 0.2s;
+    color: var(--color-text);
+
+    //&::placeholder {
+    //  color: #9ca3af;
+    //}
+
+    &:focus {
+      border-color: #4f46e5;
+      box-shadow: 0 0 0 2px rgba(79,70,229,0.2);
+      outline: none;
+      background-color: var(--color-section-bg);
+    }
+
+    &:required {
+      //background-color: red;
+    }
+
+    &:disabled {
+      background: rgba(255,255,255,0.6);
+    }
+  }
+
+  input[type="checkbox"] {
+    //padding: 40px;
+    width: 18px;
+    height: 18px;
+
+    &:checked {
+      accent-color: var(--color-prime);
+    }
+  }
+
+}
+
+.labelStart {
+  align-self: start;
+}
+
+.labelCenter {
+  align-self: center;
+}
+
+.labelEnd {
+  align-self: end;
+}

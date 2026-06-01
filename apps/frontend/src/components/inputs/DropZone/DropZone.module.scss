@@ -1,0 +1,10 @@
+.dropZone {
+  height: 8px;
+  margin: 4px 0;
+  background: transparent;
+  transition: background 0.2s;
+
+  &.active {
+    background: #4f46e5; // подсветка при наведении
+  }
+}

@@ -1,0 +1,60 @@
+.custom_button {
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  font-size: 0.7rem;
+  transition: background-color 0.5s;
+}
+.custom_button:disabled {
+  background-color: var(--color-text-light);
+  cursor: not-allowed;
+}
+.custom_button:disabled:hover {
+  background-color: var(--color-text-light);
+}
+.custom_button__none {
+  background-color: transparent;
+}
+.custom_button__none:hover {
+  background-color: var(--color-secondary);
+}
+.custom_button__primary {
+  background-color: var(--color-primary);
+}
+.custom_button__primary:hover {
+  background-color: var(--color-primary-hover);
+}
+.custom_button__success {
+  background-color: var(--color-success);
+}
+.custom_button__success:hover {
+  background-color: var(--color-success-hover);
+}
+.custom_button__secondary {
+  background-color: var(--color-secondary);
+}
+.custom_button__secondary:hover {
+  background-color: var(--color-secondary-hover);
+}
+.custom_button__warning {
+  background-color: var(--color-warning);
+}
+.custom_button__warning:hover {
+  background-color: var(--color-warning-hover);
+}
+.custom_button__danger {
+  background-color: var(--color-error);
+}
+.custom_button__danger:hover {
+  background-color: var(--color-error-hover);
+}
+.custom_button__transparent {
+  background-color: transparent;
+}
+
+/*# sourceMappingURL=CustomButton.module.css.map */

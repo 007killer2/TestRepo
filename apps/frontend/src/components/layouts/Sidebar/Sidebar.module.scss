@@ -1,0 +1,358 @@
+/*
+
+@use "@frontend/styles/mixins";
+@use "@frontend/styles/variables";
+:root {
+  --bg: #0f1115;
+  --panel: #151821;
+  --panel-2: #1b2030;
+  --border: #23283a;
+  --text: #e6e8ee;
+  --muted: #9aa0b4;
+  --primary: #6ea8fe;
+  --success: #4ade80;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --gap: 16px;
+}
+.sidebar {
+  background: var(--color-section-bg, #151821); //--panel
+  border-right: 1px solid var(--color-border, #23283a); //--border
+  border-bottom: 1px solid var(--color-border, #23283a);
+  border-radius: 0 0 1rem 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-border, #23283a); //--border
+
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__item {
+    padding: 10px 12px;
+    border-radius: var(--radius-sm, 8px); //--radius-sm
+    font-size: 14px;
+    color: var(--color-text, #9aa0b4); //--muted
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__link {
+    display: flex;
+    //flex-direction: column;
+    align-items: center;
+    justify-content: center; // по центру, как в старых ссылках
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+
+    color: var(--color-text);
+    text-decoration: none;
+    text-align: center;
+
+    transition: color 0.5s, background-color 0.2s ease;
+
+    &:hover {
+      color: var(--color-primary-hover);
+    }
+
+    &--active {
+      background: var(--color-card-bg, #1b2030); //--panel-2
+      //color: var(--color-text, #e6e8ee);//--text
+      color: var(--color-primary-hover);
+    }
+  }
+
+  &__icon {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  &__label {
+    white-space: nowrap;
+  }
+
+  &--collapsed {
+    width: 72px;
+
+    .sidebar__label {
+      display: none;
+    }
+
+    .sidebar__link {
+      justify-content: center;
+    }
+  }
+}
+
+*/
+
+
+//
+//@media screen and (max-width: 425px) {
+//  //.sidebar__link {
+//  //
+//  //}
+//}
+//:root {
+//  --panel: #151821;
+//  --panel-2: #1b2030;
+//  --border: #23283a;
+//  --text: #e6e8ee;
+//  --muted: #9aa0b4;
+//  --primary: #6ea8fe;
+//  --radius-sm: 8px;
+//}
+
+.sidebar {
+  background: var(--color-section-bg);
+  border-right: 1px solid var(--color-border, #23283a);
+  border-bottom: 1px solid var(--color-border, #23283a);
+  border-radius: 0 0 1rem 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  //height: 100vh;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-border, #23283a);
+  }
+
+  &__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    flex: 1; // Занимает всё доступное пространство
+    overflow-y: auto; // ВКЛЮЧАЕМ СКРОЛЛ, если элементов много
+    padding-right: 4px; // Место под полоску скролла
+
+    // Делаем скроллбар аккуратным (Chrome/Safari)
+    &::-webkit-scrollbar {
+      width: 4px;
+    }
+    &::-webkit-scrollbar-thumb {
+      background: var(--color-border, #23283a);
+      border-radius: 10px;
+    }
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--color-text, #9aa0b4);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    width: 100%;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+      background: var(--color-card-bg, #1b2030);
+      color: var(--color-primary-hover);
+    }
+
+    &--active {
+      background: var(--color-card-bg, #1b2030);
+      color: var(--color-primary-hover);
+    }
+  }
+
+  &__label {
+    white-space: nowrap;
+  }
+
+  /* Аккордеон (Группа) */
+  &__group {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+
+    &_open {
+      .sidebar__submenu {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-top: 4px;
+        margin-bottom: 8px;
+      }
+      .sidebar__chevron {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  &__submenuInner {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0; // Даем отступы сверху и снизу всей группе, а не каждой ссылке
+    min-height: 0;   // Важно для корректного просчета высоты в некоторых браузерах
+  }
+
+  &__submenu {
+    display: none; // Скрыто по умолчанию
+    list-style: none;
+    padding-left: 20px;
+    margin-left: 12px;
+    border-left: 1px solid var(--color-border, #23283a);
+
+    // Убираем фиксированный max-height или ставим очень большой
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+
+    // Когда открыто, позволяем контенту определять высоту
+    .sidebar__group_open & {
+      max-height: 1000px; // Достаточно для любого списка
+      overflow: visible;
+    }
+  }
+
+  &__chevron {
+    margin-left: auto;
+    transition: transform 0.3s;
+    color: var(--color-text, #9aa0b4);
+  }
+
+  &__footer {
+    margin-top: auto;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border, #23283a);
+  }
+
+  /* Адаптив под мобилки */
+  @media screen and (max-width: 768px) {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 10px;
+    border-right: none;
+    border-top: 1px solid var(--color-border, #23283a);
+    z-index: 1000;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    &__header, &__footer { display: none; }
+
+    &__list {
+      flex-direction: row;
+      justify-content: space-around;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+    }
+
+    &__link {
+      flex-direction: column;
+      gap: 4px;
+      padding: 8px;
+      font-size: 10px;
+
+      //.sidebar__label { display: none; }
+    }
+  }
+}
+
+/* Шторка (Sheet) */
+.sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+  }
+
+  &__content {
+    position: relative;
+    background: var(--color-section-bg);
+    border-top: 1px solid var(--color-border, #23283a);
+    border-radius: 20px 20px 0 0;
+    padding: 16px;
+    //padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+    max-height: 75vh;
+    //overflow-y: auto;
+    animation: slideUp 0.3s ease-out;
+  }
+
+  &__handle {
+    width: 40px;
+    height: 4px;
+    background: var(--color-border, #23283a);
+    border-radius: 2px;
+    margin: 0 auto 20px;
+
+  }
+
+  &__list {
+    max-height: 100%;
+    //overflow-y: auto;
+    list-style: none;
+    //padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    overflow-y: auto; // Скролл внутри шторки
+    -webkit-overflow-scrolling: touch; // Плавность для iOS
+    padding-bottom: 20px;
+  }
+
+  &__groupTitle {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--color-text, #9aa0b4);
+    padding: 12px 12px 4px;
+    letter-spacing: 1px;
+    opacity: 0.7;
+  }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}

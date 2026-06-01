@@ -1,0 +1,39 @@
+.editContentForm__Inputs {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  border-radius: 1rem;
+}
+.editContentForm__Inputs_General {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  border-radius: 1rem;
+}
+.editContentForm__Inputs_Mods {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  border-radius: 1rem;
+  margin-top: 1rem;
+}
+.editContentForm__Inputs_Desc {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem;
+  border-radius: 1rem;
+  margin-top: 1rem;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.editContentForm__Inputs_Desc_Editor {
+  flex: 1;
+  width: 100%;
+}
+.editContentForm__Inputs_Desc_Preview {
+  flex: 1;
+  width: 100%;
+}
+
+/*# sourceMappingURL=EditContentForm.module.css.map */

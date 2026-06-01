@@ -1,0 +1,42 @@
+.viewModModal {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.viewModModal__header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  border: 1px solid rgba(205, 205, 205, 0.11);
+  padding: 8px;
+  border-radius: 8px;
+}
+.viewModModal__header_info > h4 {
+  word-break: break-word;
+}
+.viewModModal__header_info_versions {
+  display: flex;
+}
+.viewModModal__header_info_versions > ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  gap: 4px;
+}
+.viewModModal__dependencies, .viewModModal__authors, .viewModModal__contents {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 8px;
+  border: 1px solid rgba(205, 205, 205, 0.11);
+  padding: 8px;
+}
+.viewModModal__dependencies_list, .viewModModal__authors_list, .viewModModal__contents_list {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/*# sourceMappingURL=ViewModModal.module.css.map */

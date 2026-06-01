@@ -1,0 +1,49 @@
+
+.singleUploadContainer {
+  max-width: 150px;
+  max-height: 150px;
+}
+
+.dropZone {
+  width: 100%;
+  height: 100%;
+  border: 2px;
+  border-color: var(--color-border);
+  border-style: dashed;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 8px;
+  background: var(--color-section-bg);
+  transition: border-color 0.3s;
+
+  &:hover {
+    border-color: #666;
+  }
+}
+
+.filePreview {
+  width: 150px;
+  height: 150px;
+  position: relative;
+}
+.previewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fileActions {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.title {
+  font-size: 0.7rem;
+}
+
+.limit {
+  color: gray;
+  font-size: 0.7rem;
+}

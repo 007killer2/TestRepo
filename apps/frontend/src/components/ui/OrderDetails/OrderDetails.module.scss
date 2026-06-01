@@ -1,0 +1,90 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.CartOrderContainer {
+  @include mixins.flex(column, start, start);
+  gap: 15px;
+  background-color: variables.$lightCloudBG;
+  padding: 32px;
+  border-radius: 12px;
+  width: 40%;
+
+  .CartOrderTitle {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 700);
+  }
+
+  .CartOrderPriceContainer {
+    @include mixins.flex(row, space-between, center);
+    width: 100%;
+  }
+
+  .CartProductsCountPar, .CartProductsTotalPar {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 500);
+    color: variables.$grayF;
+  }
+
+  .CartProductsPricePar {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+    color: variables.$darkGrayF;
+  }
+
+  .CartOrderForm {
+    @include mixins.flex(column, center, center);
+    gap: 15px;
+    width: 100%;
+
+    input {
+      width: 100%;
+      padding: 16px 32px;
+      border: 1px solid variables.$lightGrayB;
+      border-radius: 6px;
+
+      color: variables.$darkGrayF;
+      //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+    }
+
+    .CartOrderBtn {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+      width: 100%;
+      padding: 16px 32px;
+      border: none;
+      border-radius: 6px;
+      color: variables.$whiteF;
+      cursor: pointer;
+      background-color: variables.$lightBlueBG;
+      &:hover {
+        background-color: variables.$darkGrayBG;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .CartOrderContainer {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .CartOrderContainer {
+    padding: 16px;
+    text-align: start;
+
+    .CartOrderTitle {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize30, 700);
+    }
+
+    .CartProductsCountPar, .CartProductsTotalPar {
+        //@include mixins.fontSizeAndWeight(variables.$fontSize30, 500);
+    }
+  }
+
+
+  .CartOrderPriceContainer {
+    .CartProductsPricePar {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize40, 700);
+    }
+  }
+
+
+}

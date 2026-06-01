@@ -1,0 +1,25 @@
+.accordion {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.accordion__header {
+  user-select: none;
+  color: var(--color-text);
+  width: 100%;
+  cursor: pointer;
+  position: sticky;
+  top: 5px;
+  left: 0;
+  z-index: 60;
+}
+.accordion__content {
+  width: 100%;
+  max-height: 0;
+  overflow-y: hidden;
+}
+.accordion__contentInner {
+  padding: 12px 16px;
+}
+
+/*# sourceMappingURL=AccordionComponent.module.css.map */

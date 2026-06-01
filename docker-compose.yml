@@ -1,0 +1,79 @@
+version: '3.9'
+
+networks:
+  dev:
+    driver: bridge
+
+volumes:
+  mongo-data:
+  uploads-data: # Общий том для файлов
+
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: apps/frontend/Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    volumes:
+      - uploads-data:/uploads:ro
+    restart: always # Важно для продакшена
+    networks:
+      - dev
+
+  backend:
+    build:
+      context: .
+      dockerfile: apps/backend/Dockerfile
+    container_name: backend
+    env_file:
+      - .env
+    environment:
+      - BACKEND_PORT=5000
+      - MONGO_URI=mongodb://${MONGO_INITDB_ROOT_USERNAME}:${MONGO_INITDB_ROOT_PASSWORD}@mongo:27017/${MONGO_DB_NAME}?authSource=admin
+    volumes:
+      # Бекенд пишет файлы сюда. Путь должен совпадать с настройкой multer/path.join в коде бека
+      - uploads-data:/app/packages/backend/public/uploads
+    restart: always
+    depends_on:
+      - mongo
+    networks:
+      - dev
+
+  mongo:
+    image: mongo:7
+    container_name: mongo
+    restart: always
+    volumes:
+      - mongo-data:/data/db
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
+      - MONGO_INITDB_DATABASE=${MONGO_DB_NAME}
+    networks:
+      - dev
+
+  # Mongo backup service можно оставить без изменений
+  mongo-backup:
+    image: mongo:7
+    container_name: mongo-backup
+    networks:
+      - dev
+    volumes:
+      - ./mongo-backup:/backup
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=${MONGO_INITDB_ROOT_USERNAME}
+      - MONGO_INITDB_ROOT_PASSWORD=${MONGO_INITDB_ROOT_PASSWORD}
+    restart: always
+    entrypoint: >
+      bash -c '
+        while true; do
+          mongodump --host mongo --username $$MONGO_INITDB_ROOT_USERNAME --password $$MONGO_INITDB_ROOT_PASSWORD --authenticationDatabase admin --out /backup/$$(date +%F_%H-%M-%S);
+          # Очистка старых бекапов (старше 7 дней), чтобы диск не забился
+          find /backup -type d -mtime +7 -exec rm -rf {} +;
+          sleep 86400;
+        done'
+    depends_on:
+      - mongo

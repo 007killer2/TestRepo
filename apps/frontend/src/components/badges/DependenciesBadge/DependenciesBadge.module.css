@@ -1,0 +1,38 @@
+@charset "UTF-8";
+.dependenciesBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary, #555);
+  background: var(--color-bg-secondary, #f6f6f7);
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+  user-select: none;
+}
+
+.dependenciesBadge__Required {
+  composes: dependenciesBadge;
+  color: #b91c1c;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  font-weight: 600;
+}
+
+.dependenciesBadge__Required:hover {
+  background: rgba(239, 68, 68, 0.12);
+  box-shadow: 0 2px 6px rgba(239, 68, 68, 0.15);
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+  .dependenciesBadge,
+  .dependenciesBadge__Required {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+/*# sourceMappingURL=DependenciesBadge.module.css.map */

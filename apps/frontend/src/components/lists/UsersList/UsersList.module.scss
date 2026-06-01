@@ -1,0 +1,22 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.usersListContainer {
+  @include mixins.flex(row, center, center);
+
+  flex-wrap: wrap;
+  gap: 32px;
+
+}
+
+
+
+@media screen and (max-width: 768px){
+
+  //.modsListContainer {
+  //  @include mixins.flex(column, center, center);
+  //  gap: 32px;
+  //
+  //}
+
+}

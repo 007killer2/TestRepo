@@ -1,0 +1,37 @@
+
+.session_card {
+  background: var(--color-card-bg, #1b2030);//--panel-2
+  border: 1px solid var(--color-border, #23283a);//--border
+  border-radius: 8px;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.session_meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  & > span {
+    font-size: 11px;
+    color: var(--color-text-light, #9aa0b4);//--muted
+  }
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #23283a;
+  border: 1px solid var(--color-border, #23283a);//--border
+  color: var(--muted, #9aa0b4);//--muted
+  white-space: nowrap;
+}
+
+.badge.primary { background: rgba(110,168,254,0.15); color: var(--primary, #6ea8fe); border-color: rgba(110,168,254,0.3); }
+.badge.success { background: rgba(74,222,128,0.15); color: var(--success, #4ade80); border-color: rgba(74,222,128,0.3); }
+.badge.warn { background: rgba(251,191,36,0.15); color: var(--warning, #fbbf24); border-color: rgba(251,191,36,0.3); }

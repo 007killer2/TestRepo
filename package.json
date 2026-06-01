@@ -1,0 +1,14 @@
+{
+  "name": "adt-shop",
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @repo/shared dev\" \"pnpm --filter @repo/backend dev\" \"pnpm --filter @repo/frontend dev\"",
+    "build": "pnpm --filter @repo/shared build && node -e \"const p=require('./packages/shared/package.json');p.main='./dist/index.js';require('fs').writeFileSync('./packages/shared/package.json',JSON.stringify(p,null,2))\" && pnpm --filter @repo/backend build && pnpm --filter @repo/frontend build",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.3"
+  }
+}

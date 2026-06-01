@@ -1,0 +1,29 @@
+
+
+.CategoryCard {
+  width: 316px;
+  color: var(--color-text);
+
+  img {
+    width: 100%;
+    //filter: blur(4px);
+    //transition: filter 0.5s;
+  }
+
+}
+
+
+
+@media screen and (max-width: 768px) {
+  .Category {
+    width: 100%;
+
+    .ctegoryName {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize30, 500);
+    }
+  }
+
+  .CategoryCard {
+    width: 100%;
+  }
+}

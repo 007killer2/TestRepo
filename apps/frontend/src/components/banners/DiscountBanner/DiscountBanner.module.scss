@@ -1,0 +1,124 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.DiscountBanner {
+  padding: 0 40px;
+}
+
+.DiscountBannerContainer {
+  background-image: linear-gradient(#2451C6, #0D50FF);
+  border-radius: 12px;
+  padding: 32px 0 0 0;
+  text-align: center;
+}
+
+.DiscountHeader {
+  color: variables.$whiteF;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+}
+
+.DiscountContent {
+  @include mixins.flex(row, space-around, end);
+  flex-wrap: wrap;
+}
+
+.DiscountForm {
+  width: 516px;
+  @include mixins.flex(column, center, center);
+  gap: 16px;
+  margin-bottom: 16px;
+
+  input {
+    width: 100%;
+    background-color: transparent;
+    outline: 1px solid variables.$whiteO;
+    border: none;
+    border-radius: 6px;
+    padding: 16px 32px;
+    color: variables.$whiteF;
+    //@include mixins.fontSizeAndWeight(2rem, 500);
+    transition: outline 0.3s;
+    &::placeholder {
+      color: variables.$whiteF;
+      //@include mixins.fontSizeAndWeight(2rem, 500);
+    }
+
+    &:focus {
+      outline: 1px solid variables.$electricPurpleO;
+
+    }
+
+    &:disabled {
+      background-color: variables.$grayBG;
+    }
+  }
+}
+
+.GetDiscountBtn {
+  background-color: variables.$whiteBG;
+  color: variables.$darkGrayF;
+  //@include mixins.fontSizeAndWeight(2rem, 600);
+  width: 100%;
+  padding: 16px 32px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+
+  &:hover {
+    background-color: variables.$darkGrayBG;
+    color: variables.$whiteF;
+  }
+
+  &:active {
+    background-color: variables.$lightCloudBG;
+    color: variables.$lightBlueF;
+    outline: none;
+  }
+
+  &:disabled {
+    background-color: variables.$grayBG;
+    color: variables.$whiteF;
+    cursor: initial;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+
+  .DiscountContent {
+    justify-content: center;
+
+    img {
+      order: 2;
+    }
+  }
+
+  .DiscountForm {
+    margin-top: 16px;
+  }
+  
+}
+
+@media screen and (max-width: 768px) {
+  .DiscountContent {
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .DiscountForm {
+    width: 100%;
+    margin: 0 16px 0 16px;
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .DiscountHeader {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize40, 700);
+  }
+
+  .DiscountBanner {
+    padding: 0 20px;
+  }
+}

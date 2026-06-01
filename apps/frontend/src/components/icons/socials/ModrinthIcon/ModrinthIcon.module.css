@@ -1,0 +1,9 @@
+.mdrinthIcon {
+  color: #1ABC9C;
+  transition: color 0.5s ease;
+}
+.mdrinthIcon:hover {
+  color: #159A8A;
+}
+
+/*# sourceMappingURL=ModrinthIcon.module.css.map */

@@ -1,0 +1,1 @@
+export {PluginsTableBlock} from "./PluginsTableBlock";

@@ -1,0 +1,37 @@
+.cell_main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cell_main img {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--color-border);
+}
+
+.tableActions {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--color-border, #23283a);
+  background: var(--color-card-bg, #1b2030);
+  color: var(--color-text, #e6e8ee);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--primary, #6ea8fe);
+  color: #0b1020;
+  border-color: transparent;
+  font-weight: 600;
+}
+
+/*# sourceMappingURL=ModCellBlock.module.css.map */

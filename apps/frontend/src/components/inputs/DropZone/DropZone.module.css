@@ -1,0 +1,11 @@
+.dropZone {
+  height: 8px;
+  margin: 4px 0;
+  background: transparent;
+  transition: background 0.2s;
+}
+.dropZone.active {
+  background: #4f46e5;
+}
+
+/*# sourceMappingURL=DropZone.module.css.map */

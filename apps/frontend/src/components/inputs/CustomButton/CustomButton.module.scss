@@ -1,0 +1,113 @@
+
+.custom_button {
+  cursor: pointer;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  background-color: var(--color-primary);
+  //color: var(--color-text);
+
+  //color: #FFFFFFFF;
+
+  //border: none;
+  //border-radius: 6px;
+  //padding: 4px 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  //font-size: 0.7rem;
+
+  padding: 8px 12px;
+  border-radius: var(--radius-sm, 8px);
+  border: 1px solid var(--color-border, #23283a);//--border
+  background: var(--color-card-bg, #1b2030);//--panel-2
+  color: var(--color-text, #e6e8ee);
+  //font-size: 13px;
+  //cursor: pointer;
+
+  transition: background-color 0.5s;
+
+  &:disabled {
+    background-color: var(--color-text-light);
+    cursor: not-allowed;
+
+    &:hover {
+      background-color: var(--color-text-light);
+    }
+  }
+
+  &__none {
+    background-color: transparent;
+    &:hover {
+      background-color: var(--color-secondary);
+    }
+  }
+
+  &__primary {
+    //color: var(--color-text-inverse);
+    background-color: var(--color-primary);
+    &:hover {
+      background-color: var(--color-primary-hover);
+    }
+  }
+
+  &__success {
+    //color: var(--color-text-inverse);
+    background-color: var(--color-success);
+    &:hover {
+      background-color: var(--color-success-hover);
+    }
+  }
+
+  &__secondary {
+    //color: var(--color-text-inverse);
+    background-color: var(--color-secondary);
+    &:hover {
+      background-color: var(--color-secondary-hover);
+    }
+  }
+
+  &__warning {
+    //color: var(--color-text-inverse);
+    background-color: var(--color-warning);
+    &:hover {
+      background-color: var(--color-warning-hover);
+    }
+  }
+
+  &__danger {
+    //color: var(--color-text-inverse);
+    background-color: var(--color-error);
+
+    &:hover {
+      background-color: var(--color-error-hover);
+    }
+  }
+
+  &__transparent {
+    //color: var(--color-text);
+    background-color: transparent;
+
+  }
+}
+
+
+//.userCardEditAndDelete {
+//  .userCardEditBtn {
+//    background-color: var(--color-primary);//#4f46e5;
+//    //color: #ffffff;
+//
+//    &:hover {
+//      background-color: var(--color-primary-hover);//#4338ca;
+//    }
+//  }
+//
+//  .userCardDeleteBtn {
+//    background-color: var(--color-error);
+//    //color: #ffffff;
+//
+//    &:hover {
+//      background-color: var(--color-error-hover);
+//    }
+//  }
+//}

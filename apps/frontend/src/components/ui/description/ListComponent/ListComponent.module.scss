@@ -1,0 +1,15 @@
+
+.listComponent {
+  counter-reset: item;
+  list-style: none;
+
+  & > li {
+    display: block;
+    counter-increment: item;
+  }
+
+  li::before {
+    content: counters(item, ".") ". ";
+  }
+}
+

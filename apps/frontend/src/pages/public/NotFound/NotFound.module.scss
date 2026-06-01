@@ -1,0 +1,88 @@
+
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.NotFound {
+  @include mixins.flex(column, center, center);
+  gap: 40px;
+  margin: 80px 0;
+  flex: 1;
+}
+
+
+
+.NotFoundInfo {
+  @include mixins.flex(column, center, center);
+  gap: 16px;
+  text-align: center;
+
+
+  .NotFoundTitle {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+    color: variables.$darkGrayF;//#282828;
+  }
+
+  .NotFoundDescription {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 500);
+    color: variables.$grayF;
+
+  }
+
+  .NotFoundBtn {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+    margin-top: 16px;
+    padding: 16px 56px;
+    border-radius: 6px;
+    background-color: variables.$lightBlueBG;
+    border: none;
+    color: variables.$whiteF;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+
+    &:hover {
+      background-color: variables.$darkGrayBG;
+    }
+
+    &:active {
+      background-color: variables.$lightCloudBG;
+      color: variables.$darkGrayF;
+    }
+  }
+}
+
+@media screen and (max-width: 768px){
+  .NotFound {
+    margin: 40px 0;
+  }
+
+  .NotFoundFourImg {
+    width: 50vw;
+  }
+
+  .NotFoundInfo {
+    .NotFoundTitle {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize40, 700);
+    }
+  }
+}
+
+@media screen and (max-width: 320px){
+  .NotFound {
+    margin: 20px 0;
+  }
+
+  .NotFoundInfo {
+    .NotFoundTitle {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize30, 700);
+    }
+
+    .NotFoundDescription {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize16, 500);
+    }
+
+    .NotFoundBtn {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize16, 600);
+      padding: 12px 40px;
+    }
+  }
+}

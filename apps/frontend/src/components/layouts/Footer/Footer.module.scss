@@ -1,0 +1,101 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.Footer {
+  margin-top: 80px;
+  margin-bottom: 96px;
+  padding: 0 40px 80px 40px;
+}
+
+.FooterHeader {
+    //color: variables.$darkGrayF;
+    //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+    margin-bottom: 40px;
+}
+
+
+.ContactInfo {
+  display: flex;
+  flex-direction: column;
+
+  gap: 32px;
+}
+
+
+.FooterMap {
+  width: 100%;
+  height: 350px;
+
+    iframe {
+      border-radius: 12px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+  .Footer {
+    @include mixins.flex(column, center, center);
+  }
+
+  .ContactInfo {
+    @include mixins.flex(column, center, center);
+    gap: 16px;
+    width: 100%;
+  }
+
+
+
+  .ContactCardContainer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ContactCard {
+    width: 100%;
+  }
+
+
+
+
+
+}
+
+@media screen and (max-width: 425px) {
+  .Footer {
+    padding: 0 10px 0 10px;
+  }
+
+  .ContactCard {
+    h4 {
+      //@include mixins.fontSizeAndWeight(1.5rem, 500);
+      color: #8B8B8B;
+    }
+
+    p {
+      //@include mixins.fontSizeAndWeight(variables.$fontSize36, 600);
+      color: #282828;
+    }
+  }
+}
+
+
+@media screen and (max-width: 375px) {
+
+  .FooterHeader {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize48, 700);
+  }
+
+  .ContactCard {
+    h4 {
+      //@include mixins.fontSizeAndWeight(1.0rem, 500);
+      color: #8B8B8B;
+    }
+
+    p {
+      //@include mixins.fontSizeAndWeight(3.2rem, 600);
+      color: #282828;
+    }
+  }
+
+}

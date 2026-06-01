@@ -1,0 +1,43 @@
+.jsonToolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2d2d2d;
+  padding: 8px 15px;
+  border-radius: 8px 8px 0 0;
+  border: 1px solid #333;
+  border-bottom: none;
+}
+
+.jsonLabel {
+  color: #888;
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.prettifyBtn {
+  background: #3e3e3e;
+  color: #ccc;
+  border: none;
+  padding: 6px 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover {
+    background: #4e4e4e;
+    color: #fff;
+  }
+}
+
+.jsonArea {
+  /* Добавь к прошлым стилям это, чтобы углы снизу были закруглены */
+  border-radius: 0 0 8px 8px;
+}
+
+.container {
+  //width: 100%;
+
+}

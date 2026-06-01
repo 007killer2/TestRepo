@@ -1,0 +1,29 @@
+.accordion {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+
+
+  &__header {
+    user-select: none;
+    color: var(--color-text);
+    width: 100%;
+    cursor: pointer;
+    position: sticky;
+    top: 5px;
+    left: 0;
+    z-index: 60;
+  }
+
+  &__content {
+    width: 100%;
+    max-height: 0;
+    overflow-y: hidden;
+
+    &Inner {
+      padding: 12px 16px;
+      //max-height: 50vh;
+      //overflow-y: scroll;
+    }
+  }
+}

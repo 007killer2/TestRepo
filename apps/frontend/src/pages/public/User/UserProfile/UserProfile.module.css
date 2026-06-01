@@ -1,0 +1,65 @@
+.activeLink {
+  background: var(--color-card-bg, #1b2030);
+  color: var(--color-primary-hover);
+}
+
+.profileSidebar {
+  background: var(--color-section-bg, #151821);
+  border-right: 1px solid var(--border, #23283a);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar_profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border, #23283a);
+}
+
+.avatar_lg {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border, #23283a);
+}
+
+.sidebar_profile .meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.role {
+  font-size: 12px;
+  color: var(--muted, #9aa0b4);
+  text-transform: capitalize;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.userProfile {
+  display: flex;
+  position: relative;
+}
+
+@media screen and (max-width: 768px) {
+  .profileSidebar {
+    top: initial;
+  }
+}
+
+/*# sourceMappingURL=UserProfile.module.css.map */

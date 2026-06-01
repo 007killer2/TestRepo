@@ -1,0 +1,39 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.modsComponent {
+  padding: 0 40px 0 40px;
+}
+
+
+
+.NoCategories {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize40, 600);
+  text-align: center;
+}
+
+//
+//a {
+//  text-decoration: none;
+//  color: variables.$darkGrayF;
+//  //@include mixins.fontSizeAndWeight(2rem, 500);
+//  text-align: center;
+//}
+
+
+@media screen and (max-width: 768px){
+  .modsComponent {
+    @include mixins.flex(column, center, center);
+  }
+  
+}
+
+@media screen and (max-width: 425px){
+  .modsComponent {
+    @include mixins.flex(column, center, center);
+    padding: 0 20px;
+
+  }
+
+
+}

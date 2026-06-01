@@ -1,0 +1,20 @@
+.dashboardStatsCard {
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  width: max-content;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dashboardStatsCard__Header {
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+}
+.dashboardStatsCard__Count {
+  font-size: var(--font-size-h4);
+  font-weight: 500;
+}
+
+/*# sourceMappingURL=DashboardStatsCard.module.css.map */

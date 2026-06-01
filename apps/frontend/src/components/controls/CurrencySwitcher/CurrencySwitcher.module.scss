@@ -1,0 +1,15 @@
+.currencySwitcher {
+  //position: fixed;
+  //bottom: 80px;
+  //right: 15px;
+  //z-index: var(--z-index-toast);
+  //font-size: var(--font-size-h6);
+
+  overflow: hidden; /* чтобы волна не выходила за кнопку */
+  padding: 0.5rem 1rem;
+  border: none;
+  background-color: #4f46e5;
+  color: white;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}

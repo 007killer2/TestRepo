@@ -1,0 +1,9 @@
+.vkIcon {
+  color: #4680C2;
+  transition: color 0.5s ease;
+}
+.vkIcon:hover {
+  color: #346096;
+}
+
+/*# sourceMappingURL=VKIcon.module.css.map */

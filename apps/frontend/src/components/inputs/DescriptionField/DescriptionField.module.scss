@@ -1,0 +1,17 @@
+.descriptionWrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  //align-items: start;
+  background: #2d2d2d;
+  padding: 8px 15px;
+  border-radius: 8px 8px 0 0;
+  border: 1px solid #333;
+  border-bottom: none;
+
+}
+
+.descriptionBlock {
+  flex: 1;
+  width: 100%;
+}

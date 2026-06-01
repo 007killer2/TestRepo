@@ -1,0 +1,111 @@
+.uploader {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dropZone {
+  border: 2px;
+  border-color: var(--color-border);
+  border-style: dashed;
+  padding: 2rem;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 8px;
+  background: var(--color-section-bg);
+  transition: border-color 0.3s;
+}
+.dropZone:hover {
+  border-color: #666;
+}
+
+.previewList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.title {
+  font-size: 0.5rem;
+}
+
+.limit {
+  color: gray;
+  font-size: 0.5rem;
+}
+
+.previewItem {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: inline-block;
+  margin: 6px;
+  cursor: grab;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.previewItem:hover {
+  border-color: #ccc;
+}
+.previewItem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.previewItem .actions {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  display: flex;
+  gap: 4px;
+}
+.previewItem .actions button {
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+.dragging {
+  opacity: 0.6;
+  transform: scale(1.05);
+  border-color: #007bff;
+}
+
+.cropModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  color: white;
+}
+
+.cropContainer {
+  position: relative;
+  width: 90%;
+  height: 70%;
+  background: #222;
+}
+
+.cropControls {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+.cropControls select, .cropControls button {
+  padding: 5px 10px;
+}
+.cropControls button {
+  background: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+/*# sourceMappingURL=MultipleImageUploader.module.css.map */

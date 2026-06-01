@@ -1,0 +1,84 @@
+
+.slimModCard {
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-bg);
+  border-radius: 8px;
+  padding: 8px 16px;
+
+  &__desc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 4px;
+    & > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      gap: 4px;
+
+      & > p {
+        font-size: var(--font-size-h5);
+      }
+    }
+
+  }
+  //
+  //background: rgba(255, 255, 255, 0.2);
+  //backdrop-filter: blur(15px) saturate(164%);
+  //-webkit-backdrop-filter: blur(15px) saturate(164%);
+  //border: 2px solid rgba(255, 255, 255, 0.3);
+  //border-radius: 16px;
+  //box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  //
+  //padding: 8px 16px;
+  //width: max-content;
+  //max-width: 280px;
+  //max-height: 500px;
+  //
+  //transition: box-shadow 0.5s ease;
+  //
+  //
+  //&__dependencies {
+  //  display: flex;
+  //  flex-wrap: wrap;
+  //
+  //  & > ul {
+  //    display: flex;
+  //    flex-wrap: wrap;
+  //  }
+  //}
+  //
+  //& > img {
+  //  width: 100%;
+  //}
+  //
+  //&:hover {
+  //
+  //  box-shadow: 0 0 9px 2px rgba(115, 25, 224, 0.64);
+  //}
+}
+
+
+@media screen and (max-width: 425px) {
+  .slimModCard {
+    flex-direction: column;
+    justify-content: center;
+
+    &__desc {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      & > div {
+        align-items: center;
+      }
+    }
+  }
+  
+}

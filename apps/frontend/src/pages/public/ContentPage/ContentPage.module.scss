@@ -1,0 +1,188 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.ProductFullBlock {
+  margin: 0 40px;
+}
+
+.ProductFull {
+    @include mixins.flex(row, space-around, start);
+  flex-wrap: wrap;
+}
+
+
+
+
+
+
+.ProductFullInfoContainer {
+  max-width: 574px;
+
+  //h2 {
+  //  @include mixins.fontSizeAndWeight(variables.$fontSize40, 700);
+  //}
+}
+
+.ProductFullPriceInfo {
+
+  @include mixins.flex(row, center, end);
+  gap: 16px;
+  position: relative;
+  width: max-content;
+}
+
+
+
+.ProductDPrice {
+  color: variables.$darkGrayF;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700);
+    margin-right: 16px;
+}
+
+.ProductPrice {
+  color: variables.$grayF;
+  text-decoration: line-through;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize40, 500);
+}
+
+
+
+.ProductDiscount {
+  background-color: variables.$lightBlueBG;
+  color: variables.$whiteF;
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  width: max-content;
+  padding: 4px 8px;
+  border-radius: 6px;
+
+  align-self: start;
+}
+
+
+////////////
+
+.ProductFullControlPanel {
+  @include mixins.flex(row, start, center);
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.AddToCartBtn {
+  background-color: variables.$lightBlueBG;
+  color: variables.$whiteF;
+ // @include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  width: 316px;
+  height: 100%;
+
+  padding: 16px 32px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+
+
+  &:hover {
+    background-color: variables.$darkGrayBG;
+  }
+
+  &:active {
+    background-color: variables.$whiteBG;
+    color: variables.$darkGrayF;
+  }
+}
+
+.QuantityContainer {
+  @include mixins.flex(row, center, center);
+  gap: 16px;
+
+  width: max-content;
+  height: 58px;
+  border: 1px solid variables.$lightGrayB;
+    border-radius: 6px;
+}
+.QuantityBtn {
+  width: 58px;
+  height: 58px;
+  border: 1px solid variables.$lightGrayB;
+  border-radius: 6px;
+  //font-size: variables.$fontSize36;
+  transition: background-color 0.5s, color 0.5s;
+
+  &:hover {
+    background-color: #e9e9e9;
+    color: #1f429c;
+  }
+
+  &:first-child {
+    margin-right: 8px;
+  }
+
+  &:last-child {
+    margin-left: 8px;
+  }
+}
+
+.Quantity {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  @include mixins.flex(row, center, center);
+  width: 10px;
+}
+
+
+.ProductFullDescContainer {
+
+  .ProductFullDescHeader {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+    margin: 32px 0 16px 0;
+  }
+
+  .ProductFullDescOverflowContainer {
+    //overflow: scroll;
+    max-width: 548px;
+    //height: 300px;
+
+    .ProductFullDescPar {
+     // @include mixins.fontSizeAndWeight(variables.$fontSize16, 400);
+      line-height: 26px;
+      overflow: hidden;
+    }
+  }
+
+}
+
+
+@media screen and (max-width: 1024px) {
+  .ProductFull {
+    @include mixins.flex(column, center, center);
+
+  }
+
+}
+
+@media screen and (max-width: 375px) {
+
+  .ProductFullInfoContainer {
+    h2 {
+       // @include mixins.fontSizeAndWeight(variables.$fontSize24, 700);
+    }
+
+    .ProductFullPriceInfo {
+      gap: 8px;
+      .ProductDPrice {
+        //@include mixins.fontSizeAndWeight(variables.$fontSize36, 700);
+      }
+
+      .ProductPrice {
+       // @include mixins.fontSizeAndWeight(variables.$fontSize24, 500);
+      }
+
+      .ProductDiscount {
+        //@include mixins.fontSizeAndWeight(variables.$fontSize16, 600);
+      }
+    }
+  }
+
+  .AddToCartBtn {
+    width: 75vw;
+  }
+}

@@ -1,0 +1,167 @@
+@charset "UTF-8";
+.dashboardPage {
+  width: 100%;
+  background-color: var(--color-bg);
+  padding: 5%;
+  border: 1px solid var(--color-border);
+}
+.dashboardPage h1 {
+  margin-bottom: 16px;
+}
+
+.dashboardRecentSection {
+  gap: 16px;
+  margin-top: 16px;
+  background-color: var(--color-section-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1rem;
+}
+.dashboardRecentSection ul {
+  list-style: none;
+}
+
+.dashboardRecentCardList {
+  border: 1px solid var(--color-border);
+  background-color: var(--color-section-bg);
+  border-radius: 16px;
+  width: max-content;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.recentItem {
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-card-bg);
+  transition: transform 0.5s ease;
+}
+.recentItem:hover {
+  transform: scale(1.05);
+}
+.recentItem img {
+  width: 36px;
+}
+
+.recentItemLeft {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+}
+.authorInfo .authorInfoUsername {
+  font-weight: 700;
+}
+
+.authorInfoRoleFirstSpan {
+  font-weight: 600;
+}
+
+.test {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--color-section-bg, #151821);
+  border: 1px solid var(--color-border, #23283a);
+  border-radius: var(--radius, 12px);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card_title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list_item {
+  display: grid;
+  grid-template-columns: 48px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  background: var(--color-card-bg, #1b2030);
+  border: 1px solid var(--color-border, #23283a);
+  border-radius: var(--radius-sm, 8px);
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+.list_item img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid var(--color-border, #23283a);
+}
+
+.list_item .title {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.list_item .subtitle {
+  font-size: 11px;
+  color: var(--muted, #9aa0b4);
+}
+
+.animatedGradientText {
+  background: linear-gradient(270deg, #ff6b6b, #fddb92, #4facfe, #ff6b6b);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text; /* для Safari */
+  color: transparent;
+  animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@media screen and (max-width: 768px) {
+  .dashboard {
+    width: 100%;
+  }
+  .dashboardRecentCardList {
+    width: 100%;
+  }
+  .dashboardRecentCardList > li {
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=Dashboard.module.css.map */

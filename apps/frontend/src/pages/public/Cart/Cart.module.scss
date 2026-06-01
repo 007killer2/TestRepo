@@ -1,0 +1,88 @@
+@use "@frontend/styles/variables";
+@use "@frontend/styles/mixins";
+
+.Cart {
+  padding: 0 40px;
+}
+
+.CartHeader {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize64, 700)
+}
+
+.CartContainer {
+  @include mixins.flex(row, space-between, start);
+  gap: 16px;
+  .CartProducts {
+    @include mixins.flex(column, start, start);
+    gap: 15px;
+  }
+
+}
+
+.ContinueShoppingBtn {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+  margin-top: 16px;
+  padding: 16px 56px;
+  border-radius: 6px;
+  background-color: variables.$lightBlueBG;
+  border: none;
+  color: variables.$whiteF;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+
+  &:hover {
+    background-color: variables.$darkGrayBG;
+  }
+
+  &:active {
+    background-color: variables.$whiteBG;
+    color: variables.$darkGrayF;
+  }
+
+}
+
+@media screen and (max-width: 1024px) {
+  .CartContainer {
+    @include mixins.flex(column, center, center);
+    gap: 16px;
+
+    .CartOrderContainer {
+        width: 100%;
+
+      .CartProducts {
+        width: 100%;
+      }
+    }
+  }
+}
+
+
+@media screen and (max-width: 768px) {
+  .CartContainer {
+    .CartProducts {
+      @include mixins.flex(row, center, start);
+      flex-wrap: wrap;
+      //gap: 16px;
+
+    }
+  }
+}
+
+@media screen and (max-width: 425px) {
+  .Cart {
+    padding: 0 24px;
+  }
+
+  .CartContainer {
+    .CartProducts {
+      @include mixins.flex(column, center, center);
+
+    }
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .Cart {
+    padding: 0 12px;
+  }
+}

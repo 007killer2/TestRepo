@@ -1,0 +1,13 @@
+
+
+.editModalUserDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  &General {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+  }
+}

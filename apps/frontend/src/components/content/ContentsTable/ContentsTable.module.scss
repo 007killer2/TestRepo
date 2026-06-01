@@ -1,0 +1,89 @@
+//table { width: 100%; border-collapse: collapse; }
+//thead th {
+//  padding: 9px 18px; font-size: 11px; font-weight: 600;
+//  text-transform: uppercase; letter-spacing: .07em;
+//  color: var(--color-text-muted); text-align: left;
+//  border-bottom: 1px solid var(--color-border); white-space: nowrap;
+//
+//}
+//tbody tr {
+//  border-bottom: 1px solid var(--color-border);
+//  cursor: pointer; transition: background var(--transition-fast);
+//}
+//tbody tr:last-child { border-bottom: none; }
+//tbody tr:hover {
+//  background: var(--color-card-bg);
+//}
+//td { padding: 11px 18px; vertical-align: middle; }
+
+.resCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.linkSm {
+  font-size: 12px; font-weight: 500; color: var(--color-primary);
+  text-decoration: none; padding: 4px 8px; border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+
+  &:hover {
+    background: var(--c-primary-dim);
+  }
+}
+
+/* ── Card ── */
+.card {
+  background: var(--color-section-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  min-width: 0;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow var(--transition-fast);
+
+  &:hover { box-shadow: var(--shadow-card-hover); }
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-section-bg);
+  border-radius: 1rem 1rem 0 0;
+}
+
+.cardTitle { font-size: 13px; font-weight: 600; color: var(--color-text); }
+.cardMeta  { font-size: 12px; color: var(--color-text-muted); margin-top: 1px; }
+
+
+
+.title {
+  font-weight: 600;
+  font-size: var(--font-size-base);
+}
+
+.subtitle {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted, #9aa0b4);//--muted
+}
+
+.mono {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.tableWrap {
+  width:      100%;
+  overflow-x: auto;
+}
+
+.table {
+  width:           100%;
+  border-collapse: collapse;
+}

@@ -1,0 +1,34 @@
+@use "../../../styles/variables";
+@use "../../../styles/mixins.css";
+
+.CartOrderForm {
+  @include mixins.flex(column, center, center);
+  gap: 15px;
+  width: 100%;
+
+  input {
+    width: 100%;
+    padding: 16px 32px;
+    border: 1px solid variables.$lightGrayB;
+    border-radius: 6px;
+  }
+
+  .CartOrderBtn {
+    //@include mixins.fontSizeAndWeight(variables.$fontSize20, 600);
+    width: 100%;
+    padding: 16px 32px;
+    border: none;
+    border-radius: 6px;
+    color: variables.$whiteF;
+    cursor: pointer;
+    background-color: variables.$lightBlueBG;
+    &:hover {
+      background-color: variables.$darkGrayBG;
+    }
+  }
+}
+
+.Error {
+  //@include mixins.fontSizeAndWeight(variables.$fontSize24, 600);
+    color: variables.$redF;
+}
